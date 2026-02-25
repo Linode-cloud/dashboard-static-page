@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HRD Community Home Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "navy-dark": "#0d171b",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Lexend', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-navy-dark dark:text-slate-200">
+<div class="flex h-screen overflow-hidden">
+<!-- SideNavBar -->
+<aside class="w-64 flex-shrink-0 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-dark flex flex-col justify-between p-4">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-3 px-2">
+<div class="bg-primary rounded-lg size-10 flex items-center justify-center text-white">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div class="flex flex-col">
+<h1 class="text-navy-dark dark:text-white text-base font-bold leading-none">HRD Community</h1>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1">Peer-to-peer learning</p>
+</div>
+</div>
+<button class="w-full flex items-center justify-center gap-2 rounded-xl h-11 bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+<span>Ask for Help</span>
+</button>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary/10 text-primary" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-sm font-medium">Home</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-sm font-medium">My Questions</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span class="text-sm font-medium">Communities</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined">library_books</span>
+<span class="text-sm font-medium">Resources</span>
+</a>
+</nav>
+<div class="pt-4 border-t border-slate-100 dark:border-slate-800">
+<p class="px-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-2">Saved Topics</p>
+<div class="flex flex-col gap-1 text-sm">
+<a class="flex items-center gap-3 px-3 py-1.5 text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="#"># computer-science</a>
+<a class="flex items-center gap-3 px-3 py-1.5 text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="#"># ui-ux-design</a>
+<a class="flex items-center gap-3 px-3 py-1.5 text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="#"># react-native</a>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-sm font-medium">Settings</span>
+</a>
+<div class="flex items-center gap-3 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/50">
+<div class="size-8 rounded-full bg-cover" data-alt="Profile picture of Sarah Miller" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBfTaPUN7q3zrRMTl5wM9VCaOQon9y1FdUqQgwWuY8Uat9ZWkbmQr1PnpbLB1ztvaokbA6-KcBhIoayLX2z9A11O-ATKz4K8XSxzcN0kXBSQ2RXBZueFEmBfaDdaEFxS-G1mctBiUrXnkJB_ekxjc1dgf7aOtWgBEOR43eKGgib0ujNWmvYqY5BK_ju2faBsO-RV7a7_B8BDss0tt5wQOBZjykv8lUDFSVjrMU01rJfDtwQfTmKxCqXq9-fVXDO9EhRvbbj6TY7t3I");'></div>
+<div class="flex flex-col">
+<p class="text-xs font-bold leading-none">Sarah Miller</p>
+<p class="text-[10px] text-slate-500">Pro Member</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col overflow-y-auto">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-10 flex items-center justify-between bg-white/80 dark:bg-navy-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 px-8 py-3">
+<div class="flex items-center gap-8 w-full max-w-2xl">
+<label class="flex-1">
+<div class="flex items-center bg-slate-100 dark:bg-slate-800 rounded-xl px-4 h-10 border border-transparent focus-within:border-primary/30 transition-all">
+<span class="material-symbols-outlined text-slate-400 text-[20px]">search</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-sm placeholder:text-slate-400" placeholder="Search questions, topics, or mentors..."/>
+</div>
+</label>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-6 mr-6 border-r border-slate-200 dark:border-slate-800 pr-6">
+<a class="text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-primary" href="#">Dashboard</a>
+<a class="text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-primary" href="#">Discover</a>
+<a class="text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-primary" href="#">Mentors</a>
+</div>
+<button class="relative size-10 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full border-2 border-white dark:border-navy-dark"></span>
+</button>
+<button class="size-10 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">help</span>
+</button>
+</div>
+</header>
+<div class="flex-1 flex px-8 py-6 gap-8">
+<!-- Center: Feed -->
+<div class="flex-1 max-w-4xl flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<h2 class="text-3xl font-bold tracking-tight text-navy-dark dark:text-white">Question Feed</h2>
+<p class="text-slate-500 text-sm">Join the discussion and help your peers.</p>
+</div>
+<!-- Chips -->
+<div class="flex gap-2 pb-2">
+<button class="flex h-9 items-center gap-2 px-4 rounded-full bg-primary text-white text-sm font-medium">
+<span>All Topics</span>
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+<button class="flex h-9 items-center gap-2 px-4 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-sm font-medium hover:border-primary transition-colors">
+<span>Computer Science</span>
+</button>
+<button class="flex h-9 items-center gap-2 px-4 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-sm font-medium hover:border-primary transition-colors">
+<span>Design</span>
+</button>
+<button class="flex h-9 items-center gap-2 px-4 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-sm font-medium hover:border-primary transition-colors">
+<span>Mathematics</span>
+</button>
+</div>
+<!-- Feed Cards -->
+<div class="grid gap-4">
+<!-- Card 1 -->
+<div class="bg-white dark:bg-navy-dark border border-slate-200 dark:border-slate-800 rounded-xl p-5 hover:shadow-xl hover:shadow-primary/5 transition-all">
+<div class="flex items-start gap-4">
+<div class="size-12 rounded-xl bg-cover flex-shrink-0" data-alt="Avatar of Alex Johnson" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBFbO-EMRRxloAWKuwNwq2hPB6orDrQxZ9lM7716Nklw7_P6r5SL4DHK9F0crdwIOhfvQy7ZyNLh05gmO85e_S3qIyMoSRPrEPD8_-NwQjN3R330N7l5gDOJR_viuJTGED7Jub2gXJOMGOINS4J1hUQoUoUZwxyev1_ggxytJfPpnM37N6HT-xmRh60yIHYcRnNlnlWr8cdLf9sRTAnqN5xagyc4V6JPHNnuUiOxxsZGhtQkNBQIrQNauUyTxK06uWkFFZX89pf6-M");'></div>
+<div class="flex-1">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold text-primary px-2 py-0.5 bg-primary/10 rounded">DEVELOPMENT</span>
+<span class="text-xs text-slate-400">• Asked by Alex Johnson • 5 mins ago</span>
+</div>
+<span class="text-xs text-slate-400 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">visibility</span> 124</span>
+</div>
+<h3 class="text-lg font-bold text-navy-dark dark:text-white leading-snug mb-2">How do I implement a custom hook in React for data fetching?</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2 mb-4">
+                                        I'm trying to create a reusable hook to handle loading states and errors across my application. I've tried using useEffect but I'm getting some weird behavior with race conditions...
+                                    </p>
+<div class="flex items-center justify-between">
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-bold text-slate-500 uppercase">#react</span>
+<span class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-bold text-slate-500 uppercase">#hooks</span>
+</div>
+<button class="px-5 py-2 bg-primary text-white text-xs font-bold rounded-lg hover:bg-primary/90 transition-all">View Answers (12)</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white dark:bg-navy-dark border border-slate-200 dark:border-slate-800 rounded-xl p-5 hover:shadow-xl hover:shadow-primary/5 transition-all">
+<div class="flex items-start gap-4">
+<div class="size-12 rounded-xl bg-cover flex-shrink-0" data-alt="Avatar of Jordan Lee" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBa3H8sc8r3jU8P3Y4Lb3n9pnuy58jXnqnyCI4KWS6nelNwWSq8n8HPtOVKN5Y5kFIQE6bTpjjTsyRHlw91SazSJEhl_s_0TVPJ1vGr_69qziJlZabwRHkSPHhpnLCtlWT2aL6OGT5unc9qcr9n8dgEG46uwi6N3W9f_M6lbqxJU_-c0-3zP6M_LH--l20R5ywFxkwm1ysF6lZN9vufPBo4L8q4YyoH_WbcguFCAFCl5-g0TR2DhTmxpyQqNKi-guLduAA0ATXlCyY");'></div>
+<div class="flex-1">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold text-purple-500 px-2 py-0.5 bg-purple-500/10 rounded">DESIGN</span>
+<span class="text-xs text-slate-400">• Asked by Jordan Lee • 1 hour ago</span>
+</div>
+<span class="text-xs text-slate-400 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">visibility</span> 89</span>
+</div>
+<h3 class="text-lg font-bold text-navy-dark dark:text-white leading-snug mb-2">Best practices for accessible color contrast in Dark Mode?</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2 mb-4">
+                                        I'm working on a redesign for a dashboard and struggling to maintain WCAG AA compliance with our brand electric blue on dark backgrounds. Any tips for adjustment?
+                                    </p>
+<div class="flex items-center justify-between">
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-bold text-slate-500 uppercase">#accessibility</span>
+<span class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-bold text-slate-500 uppercase">#uiux</span>
+</div>
+<button class="px-5 py-2 bg-primary text-white text-xs font-bold rounded-lg hover:bg-primary/90 transition-all">View Answers (8)</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white dark:bg-navy-dark border border-slate-200 dark:border-slate-800 rounded-xl p-5 hover:shadow-xl hover:shadow-primary/5 transition-all">
+<div class="flex items-start gap-4">
+<div class="size-12 rounded-xl bg-cover flex-shrink-0" data-alt="Avatar of Emily Chen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDHSIjValudNllpPRu4g3pHzgYpNb-7atyX55N_ipuls7BbB-oJxg8V_aNrLFRjyBWdH01MeHpD0eswpa2nADvjcjs_rIApnbqGJJdNRle6OtChBUOBKnwXqYbT5WNEZ2l9nYhlIa-IjzyjcmxFAML1ZLp01IPkUuNB9u4uV6XTcFxPqW1sFbxv_zagDkGwkOoZEtCKq-xodDXgNoLgYMZS0LPt7wX7MvuhTBZ5jzAuIJZA6MTuZXOq4kap99rkRF5SndDeU2Ib1hI");'></div>
+<div class="flex-1">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold text-orange-500 px-2 py-0.5 bg-orange-500/10 rounded">MATHEMATICS</span>
+<span class="text-xs text-slate-400">• Asked by Emily Chen • 3 hours ago</span>
+</div>
+<span class="text-xs text-slate-400 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">visibility</span> 42</span>
+</div>
+<h3 class="text-lg font-bold text-navy-dark dark:text-white leading-snug mb-2">Can someone explain the Intuition behind Bayes' Theorem?</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2 mb-4">
+                                        I understand the formula mathematically, but I'm having a hard time visualizing the practical application in real-world scenarios. How do you 'think' in Bayes?
+                                    </p>
+<div class="flex items-center justify-between">
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-bold text-slate-500 uppercase">#statistics</span>
+<span class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-bold text-slate-500 uppercase">#probability</span>
+</div>
+<button class="px-5 py-2 bg-primary text-white text-xs font-bold rounded-lg hover:bg-primary/90 transition-all">View Answers (15)</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Leaderboard -->
+<aside class="w-80 flex-shrink-0 flex flex-col gap-6">
+<div class="bg-white dark:bg-navy-dark border border-slate-200 dark:border-slate-800 rounded-xl p-6">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-base font-bold text-navy-dark dark:text-white">Top Helpers</h3>
+<a class="text-xs text-primary font-bold hover:underline" href="#">See All</a>
+</div>
+<div class="flex flex-col gap-5">
+<!-- Rank 1 -->
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="size-10 rounded-full border-2 border-yellow-400 p-0.5">
+<div class="size-full rounded-full bg-cover" data-alt="Leaderboard Rank 1 profile" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1UXZgj-qEoCgqAkTUVxRzfSBFyOSZDOoJotXt_opMzw96zpnlt96IPhoTaXRrGVsYpbsJzFK6LGFkXhjWPNMR_objmC9nrYBgfZaBgvRgPNQFLMe2HB4Shprp1_LHxQmKtZ61bo4K9R5iIBaLQdDOdan4hXnFse0Ao64sDHb1XzPAVhFc-6se8ap-EVl9gC_XWs_7BL48TRqKfp2lw90Ij2eD_Idmic-snO5ccYx0xIFx21nG71ayDtBEHXnqysFXugg_58-fHwU");'></div>
+</div>
+<div class="absolute -bottom-1 -right-1 size-5 bg-yellow-400 rounded-full flex items-center justify-center border-2 border-white dark:border-navy-dark shadow-sm">
+<span class="material-symbols-outlined text-[12px] text-white">workspace_premium</span>
+</div>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold leading-none">Marcus Wright</p>
+<p class="text-[11px] text-slate-500 mt-1">1,240 points • 48 answers</p>
+</div>
+</div>
+<!-- Rank 2 -->
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="size-10 rounded-full border-2 border-slate-300 p-0.5">
+<div class="size-full rounded-full bg-cover" data-alt="Leaderboard Rank 2 profile" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8_8BC6em41-XhjyMZqUIexz3tW4jH7JAMUNSW1Eq7Sj1jXh3mjp4Bm5QTmGEBKyPAl_UlPDiyEJQGoh-IHbDGnzwm7R_h1fkGOEOdm7PmUOmgG-5qB8V4uU_XV2H8PZEwxHQ9dA-ic922iVORKduoT4JjgwOmcZN5EwWuoAi2a6qAQLlUXZZBww1KA7XjBqV9Aj15fJYMUgYCmroH_GW9jFQLO6jt4sDrkYnJaUCaoJbh6LsBtoYI5yO9DLQIu7zTkLLFearhQMQ");'></div>
+</div>
+<div class="absolute -bottom-1 -right-1 size-5 bg-slate-300 rounded-full flex items-center justify-center border-2 border-white dark:border-navy-dark shadow-sm">
+<span class="material-symbols-outlined text-[12px] text-white">workspace_premium</span>
+</div>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold leading-none">Elena Rodriguez</p>
+<p class="text-[11px] text-slate-500 mt-1">1,105 points • 32 answers</p>
+</div>
+</div>
+<!-- Rank 3 -->
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="size-10 rounded-full border-2 border-amber-600 p-0.5">
+<div class="size-full rounded-full bg-cover" data-alt="Leaderboard Rank 3 profile" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCeUYsnAPSFdL99AS-EGUHsARlRz7jAZeRfWqCSDIQ8UH5ZLndh9RrDPuYxZ7vB7LPLs74p7-agCuSGff6GUSHLRhQt_C5FcD1t-XZPfybhuSB2gA_TC-TTeQFDtiuwuwDoavxmHrnSLSg1H_sNrHM9knz1qluXfenvMeFJ6g6uX4prQ3b3qKs6Fu_kC4GY0Jrc8NxOZPlJ3nMnXwBcRd_kQ08vkAlRrkCQ44LcixZX_8ocpEV7ad4TlIqLg539ypr1keJt4AYq32M");'></div>
+</div>
+<div class="absolute -bottom-1 -right-1 size-5 bg-amber-600 rounded-full flex items-center justify-center border-2 border-white dark:border-navy-dark shadow-sm">
+<span class="material-symbols-outlined text-[12px] text-white">workspace_premium</span>
+</div>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold leading-none">David Kim</p>
+<p class="text-[11px] text-slate-500 mt-1">980 points • 27 answers</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-primary to-blue-600 rounded-xl p-6 text-white">
+<h4 class="font-bold text-lg mb-2">Level Up Your Skills</h4>
+<p class="text-blue-100 text-xs mb-4 leading-relaxed">Top contributors get access to exclusive workshops and mentor sessions. Start helping today!</p>
+<button class="w-full bg-white text-primary text-xs font-bold py-2 rounded-lg hover:bg-blue-50 transition-colors">Learn More</button>
+</div>
+<div class="flex flex-wrap gap-x-4 gap-y-2 px-2">
+<a class="text-[10px] text-slate-400 hover:text-slate-600" href="#">Privacy Policy</a>
+<a class="text-[10px] text-slate-400 hover:text-slate-600" href="#">Terms of Service</a>
+<a class="text-[10px] text-slate-400 hover:text-slate-600" href="#">Community Guidelines</a>
+<span class="text-[10px] text-slate-400">© 2024 HRD Community</span>
+</div>
+</aside>
+</div>
+</main>
+</div>
+</body></html>
